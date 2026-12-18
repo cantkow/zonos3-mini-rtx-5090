@@ -12,7 +12,7 @@ Zyphra's [ZONOS3 Mini](https://huggingface.co/Zyphra/ZONOS3-Mini), served from t
 ## Measured on this card
 
 One RTX 5090 (32 GB, driver 615.71, CUDA 13.3), the build `setup.sh` makes, through the
-[recipe harness](https://github.com/BobClawblaw/recipe-harness)'s `speech` plan (target `zonos3-mini-5090`). The
+[recipe harness](https://recipes.c21r.com)'s `speech` plan (target `zonos3-mini-5090`). The
 run's files and the spoken replies are in `evidence/2026-11-17-speech/`.
 
 | Case | Audio | Whole reply | Times real time | Streamed: first byte, done |
@@ -96,7 +96,7 @@ Clone only voices you have the right to use. Sampling fields are `temperature`, 
 
 ## Measuring it yourself
 
-    git clone https://github.com/BobClawblaw/recipe-harness && cd recipe-harness
+    git clone https://recipes.c21r.com/git/recipe-harness.git && cd recipe-harness
     cp targets/zonos3-mini-5090.local.example.toml targets/zonos3-mini-5090.local.toml   # fill in the paths
     python3 -m harness run zonos3-mini-5090 --plan speech
 
